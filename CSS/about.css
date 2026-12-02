@@ -1,0 +1,416 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#222;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:15px 40px;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+
+/* LOGO */
+
+header .logo{
+    font-size:35px !important;
+    font-weight:bold !important;
+    color:darkred !important;
+    font-family:Arial, sans-serif !important;
+}
+
+
+/* NAV */
+
+header nav{
+    display:flex;
+    align-items:center;
+}
+
+header nav a{
+    text-decoration:none !important;
+    color:#222 !important;
+    margin:0 12px;
+    font-size:20px !important;
+    font-weight:normal !important;
+    font-family:Arial, sans-serif !important;
+}
+
+header nav a:hover{
+    color:darkred !important;
+}
+
+
+/* SEARCH */
+
+header .search-box{
+    display:flex;
+    align-items:center;
+}
+
+header .search-box form{
+    display:flex;
+    align-items:center;
+}
+
+header .search-box input{
+    padding:8px;
+    width:180px;
+    font-size:16px !important;
+    font-weight:normal !important;
+    font-family:Arial, sans-serif !important;
+    border:1px solid #ccc;
+    outline:none;
+}
+
+header .search-box button{
+    padding:8px 15px;
+    background:darkred;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:16px !important;
+    font-weight:normal !important;
+    font-family:Arial, sans-serif !important;
+}
+
+header .search-box button:hover{
+    background:#8b0000;
+}
+
+
+/* ICONS */
+
+header .icons{
+    display:flex;
+    align-items:center;
+}
+
+header .icons a{
+    text-decoration:none !important;
+    color:black !important;
+    margin-left:15px;
+    font-size:22px !important;
+    font-weight:normal !important;
+    font-family:Arial, sans-serif !important;
+}
+
+header .icons a:hover{
+    color:darkred !important;
+}
+
+
+/* =========================
+   ABOUT BANNER
+========================= */
+
+.banner{
+    background:darkred;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.banner h1{
+    font-family:Arial, sans-serif;
+    font-size:40px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.banner p{
+    font-family:Arial, sans-serif;
+    font-size:20px;
+    font-weight:normal;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+
+.about img{
+    width:45%;
+    height:400px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    color:darkred;
+    font-family:Arial, sans-serif;
+    font-size:30px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    color:#444;
+    font-family:Arial, sans-serif;
+    font-size:17px;
+    font-weight:normal;
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+    margin-top:50px;
+    text-align:center;
+}
+
+.features h2{
+    color:darkred;
+    font-family:Arial, sans-serif;
+    font-size:32px;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+
+/* FEATURE CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:30px 20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.card h3{
+    color:darkred;
+    font-family:Arial, sans-serif;
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#555;
+    font-family:Arial, sans-serif;
+    font-size:16px;
+    font-weight:normal;
+    line-height:1.5;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+footer h1{
+    font-family:Arial, sans-serif;
+    font-size:25px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+footer p{
+    font-family:Arial, sans-serif;
+    font-size:16px;
+    font-weight:normal;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:1100px){
+
+    header{
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        padding:15px 20px;
+    }
+
+    header .logo{
+        font-size:28px !important;
+    }
+
+    header nav a{
+        font-size:18px !important;
+        margin:0 8px;
+    }
+
+    header .search-box input{
+        width:180px;
+    }
+
+    header .icons a{
+        font-size:20px !important;
+        margin-left:10px;
+    }
+
+    .about{
+        flex-direction:column;
+    }
+
+    .about img{
+        width:100%;
+        height:350px;
+    }
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    header .logo{
+        font-size:24px !important;
+    }
+
+    header nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    header nav a{
+        font-size:16px !important;
+        margin:5px;
+    }
+
+    header .search-box input{
+        width:150px;
+    }
+
+    header .search-box button{
+        padding:8px 10px;
+    }
+
+    header .icons a{
+        font-size:17px !important;
+        margin-left:7px;
+    }
+
+    .banner{
+        padding:40px 15px;
+    }
+
+    .banner h1{
+        font-size:30px;
+    }
+
+    .banner p{
+        font-size:17px;
+    }
+
+    .container{
+        width:94%;
+        margin:30px auto;
+    }
+
+    .about{
+        padding:20px;
+        gap:25px;
+    }
+
+    .about img{
+        height:300px;
+    }
+
+    .about-text h2{
+        font-size:26px;
+    }
+
+    .about-text p{
+        font-size:16px;
+    }
+
+    .features h2{
+        font-size:28px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+}

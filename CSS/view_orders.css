@@ -1,0 +1,637 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f5f5f5;
+
+    color: #222;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+header {
+
+    width: 100%;
+
+    min-height: 70px;
+
+    padding: 12px 35px;
+
+    background: #ffffff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    box-shadow:
+        0 2px 8px
+        rgba(0, 0, 0, 0.15);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+}
+
+
+header .logo {
+
+    margin: 0;
+
+    padding: 0;
+
+    color: darkred;
+
+    font-size: 30px;
+
+    font-weight: bold;
+}
+
+
+header nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+
+header nav a {
+
+    margin: 0 5px;
+
+    padding: 9px 10px;
+
+    color: #222;
+
+    text-decoration: none;
+
+    font-size: 16px;
+}
+
+
+header nav a:hover {
+
+    color: darkred;
+
+    background: #fff4f7;
+
+    border-radius: 6px;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.orders-page {
+
+    flex: 1;
+
+    width: 100%;
+
+    padding: 35px 20px 60px;
+}
+
+
+.container {
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: auto;
+}
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.page-header {
+
+    padding: 28px 30px;
+
+    margin-bottom: 25px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #bd0057,
+            #e05232
+        );
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 7px 18px
+        rgba(0, 0, 0, 0.12);
+}
+
+
+.page-header h1 {
+
+    margin: 0 0 7px;
+
+    font-size: 30px;
+}
+
+
+.page-header p {
+
+    margin: 0;
+
+    font-size: 15px;
+
+    opacity: 0.95;
+}
+
+
+/* =====================================================
+   ORDERS CARD
+===================================================== */
+
+.orders-card {
+
+    width: 100%;
+
+    background: white;
+
+    padding: 22px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 18px
+        rgba(0, 0, 0, 0.10);
+}
+
+
+/* =====================================================
+   TABLE WRAPPER
+===================================================== */
+
+.table-wrapper {
+
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+table {
+
+    width: 100%;
+
+    min-width: 1250px;
+
+    border-collapse: collapse;
+}
+
+
+thead {
+
+    background: #111;
+
+    color: white;
+}
+
+
+th {
+
+    padding: 15px 12px;
+
+    text-align: left;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+
+td {
+
+    padding: 13px 12px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    vertical-align: middle;
+
+    font-size: 14px;
+}
+
+
+tbody tr {
+
+    transition: 0.2s;
+}
+
+
+tbody tr:hover {
+
+    background: #fff8fb;
+}
+
+
+/* =====================================================
+   ORDER ID
+===================================================== */
+
+.order-id {
+
+    color: #bd0057;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   EMAIL
+===================================================== */
+
+.email {
+
+    color: #555;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   IMAGE
+===================================================== */
+
+.order-image {
+
+    width: 70px;
+
+    height: 85px;
+
+    object-fit: cover;
+
+    border-radius: 7px;
+
+    border: 1px solid #ddd;
+
+    display: block;
+}
+
+
+.no-image {
+
+    color: #999;
+
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   QUANTITY
+===================================================== */
+
+.quantity {
+
+    display: inline-block;
+
+    min-width: 30px;
+
+    padding: 5px 9px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    background: #f1f1f1;
+
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   PRICE
+===================================================== */
+
+.price {
+
+    color: #bd0057;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   ORDER DATE
+===================================================== */
+
+.order-date {
+
+    color: #555;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   STATUS FORM
+===================================================== */
+
+.status-form {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+
+/* =====================================================
+   STATUS SELECT
+===================================================== */
+
+.status-select {
+
+    height: 38px;
+
+    padding: 0 8px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    background: white;
+
+    color: #222;
+
+    font-size: 13px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+
+.status-select:focus {
+
+    border-color: #bd0057;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(189, 0, 87, 0.10);
+}
+
+
+/* =====================================================
+   UPDATE BUTTON
+===================================================== */
+
+.update-btn {
+
+    height: 38px;
+
+    padding: 0 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #198754;
+
+    color: white;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+
+.update-btn:hover {
+
+    background: #146c43;
+}
+
+
+/* =====================================================
+   NO ORDERS
+===================================================== */
+
+.no-orders {
+
+    padding: 50px 20px;
+
+    text-align: center;
+
+    color: #777;
+
+    font-size: 17px;
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.back-area {
+
+    margin-top: 25px;
+}
+
+
+.back {
+
+    display: inline-block;
+
+    padding: 11px 18px;
+
+    border-radius: 8px;
+
+    background: #111;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+
+.back:hover {
+
+    background: #bd0057;
+}
+
+
+/* =====================================================
+   BLACK FOOTER
+===================================================== */
+
+.site-footer {
+
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 18px 10px;
+
+    background: #000;
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 15px;
+}
+
+
+.site-footer p {
+
+    margin: 0;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 800px) {
+
+    .orders-page {
+
+        padding: 25px 12px 40px;
+    }
+
+
+    .page-header {
+
+        padding: 22px;
+
+    }
+
+
+    .page-header h1 {
+
+        font-size: 25px;
+
+    }
+
+
+    .orders-card {
+
+        padding: 12px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+
+        padding: 12px 15px;
+
+        flex-direction: column;
+
+        gap: 8px;
+    }
+
+
+    header .logo {
+
+        font-size: 25px;
+    }
+
+
+    header nav {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    header nav a {
+
+        font-size: 13px;
+
+        padding: 6px;
+    }
+
+
+    .page-header {
+
+        text-align: center;
+
+        border-radius: 12px;
+    }
+
+
+    .page-header h1 {
+
+        font-size: 22px;
+    }
+
+
+    .page-header p {
+
+        font-size: 13px;
+    }
+
+
+    .site-footer {
+
+        font-size: 13px;
+
+        padding: 16px 8px;
+    }
+
+}

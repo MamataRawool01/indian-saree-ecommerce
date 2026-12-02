@@ -1,0 +1,437 @@
+/* ========================================
+   CART PAGE
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   CART MAIN
+======================================== */
+
+.cart-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+/* ========================================
+   CART CONTAINER
+======================================== */
+
+.cart-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+
+/* ========================================
+   CART CARD
+======================================== */
+
+.cart-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.cart-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+
+/* ========================================
+   PRODUCT IMAGE
+======================================== */
+
+.cart-card img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+
+/* ========================================
+   PRODUCT NAME
+======================================== */
+
+.cart-card h3 {
+    margin: 10px 0;
+    font-size: 21px;
+    color: #222;
+}
+
+
+/* ========================================
+   PRICE
+======================================== */
+
+.price {
+    font-size: 17px;
+    color: #555;
+    margin: 10px 0;
+}
+
+
+/* ========================================
+   QUANTITY
+======================================== */
+
+.quantity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.quantity span:first-child {
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+
+/* ========================================
+   QUANTITY BUTTON
+======================================== */
+
+.qty-btn {
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    background: white;
+    color: #333;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    transition: 0.2s;
+}
+
+.qty-btn:hover {
+    background: darkred;
+    color: white;
+    border-color: darkred;
+}
+
+
+/* ========================================
+   QUANTITY NUMBER
+======================================== */
+
+.qty-number {
+    min-width: 40px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f5f5f5;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   ITEM TOTAL
+======================================== */
+
+.item-total {
+    font-size: 18px;
+    font-weight: bold;
+    color: darkred;
+    margin: 15px 0;
+}
+
+
+/* ========================================
+   ACTION LINK
+======================================== */
+
+.action-link {
+    display: block;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+
+/* ========================================
+   WISHLIST BUTTON
+======================================== */
+
+.wishlist-btn {
+    width: 100%;
+
+    padding: 11px 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #e91e63;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.wishlist-btn:hover {
+    background: #c2185b;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   BUY NOW BUTTON
+======================================== */
+
+.buy-now-btn {
+    width: 100%;
+
+    padding: 12px 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: darkred;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.buy-now-btn:hover {
+    background: #8b0000;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   REMOVE BUTTON
+======================================== */
+
+.remove-btn {
+    width: 100%;
+
+    padding: 11px 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #555;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: #222;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   EMPTY CART
+======================================== */
+
+.empty-cart {
+    grid-column: 1 / -1;
+
+    background: white;
+
+    padding: 60px 20px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.empty-cart h2 {
+    color: #555;
+    margin: 0;
+}
+
+
+/* ========================================
+   GRAND TOTAL
+======================================== */
+
+.grand-total {
+    width: 100%;
+
+    margin-top: 30px;
+
+    padding: 20px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    text-align: right;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: darkred;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ========================================
+   CHECKOUT BOX
+======================================== */
+
+.checkout-box {
+    text-align: right;
+    margin-top: 15px;
+}
+
+
+/* ========================================
+   CHECKOUT BUTTON
+======================================== */
+
+.checkout-btn {
+    padding: 14px 30px;
+
+    background: darkred;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    background: #8b0000;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    margin-top: 50px;
+
+    width: 100%;
+
+    background: black;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    font-size: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .cart-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .cart-page {
+        padding: 0 12px;
+        margin-top: 25px;
+    }
+
+    .cart-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-card img {
+        width: 160px;
+        height: 200px;
+    }
+
+    .grand-total {
+        text-align: center;
+        font-size: 21px;
+    }
+
+    .checkout-box {
+        text-align: center;
+    }
+
+    .checkout-btn {
+        width: 100%;
+    }
+
+}

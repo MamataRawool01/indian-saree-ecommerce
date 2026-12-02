@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.container h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+/* Order Card */
+
+.order-card {
+    background: #fff;
+    width: 100%;
+    min-height: 190px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 20px;
+    margin-bottom: 25px;
+
+    border-radius: 10px;
+    border: 1px solid #ddd;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+/* Product Image */
+
+.order-card img {
+    width: 150px;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+    border: 1px solid #ddd;
+
+    margin-right: 25px;
+}
+
+/* Order Details */
+
+.order-details {
+    flex: 1;
+}
+
+.order-details h3 {
+    font-size: 23px;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.order-details p {
+    font-size: 15px;
+    color: #555;
+    margin: 8px 0;
+}
+
+.order-details p b {
+    color: #111;
+}
+
+/* Order Status */
+
+.order-details .delivered {
+    display: inline-block;
+
+    background: #000;
+    color: #fff;
+
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Hover */
+
+.order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    width: 100%;
+    background: #000;
+    color: #fff;
+
+    margin-top: 50px;
+    padding-top: 40px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding-bottom: 35px;
+}
+
+.footer-section {
+    flex: 1;
+}
+
+.footer-section h3 {
+    color: #ffd166;
+    font-size: 20px;
+
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 6px 0;
+}
+
+.footer-section a {
+    display: block;
+
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 14px;
+
+    margin: 9px 0;
+
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #ffd166;
+    padding-left: 5px;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    border-top: 1px solid #333;
+
+    text-align: center;
+
+    padding: 18px 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: #aaa;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .container h2 {
+        font-size: 27px;
+    }
+
+    .order-card {
+        padding: 15px;
+    }
+
+    .order-card img {
+        width: 120px;
+        height: 150px;
+        margin-right: 18px;
+    }
+
+    .order-details h3 {
+        font-size: 20px;
+    }
+
+    .order-details p {
+        font-size: 14px;
+    }
+
+    .footer-container {
+        width: 90%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .footer-section a {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .container h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .order-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 15px;
+    }
+
+    .order-card img {
+        width: 150px;
+        height: 180px;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .order-details {
+        width: 100%;
+    }
+
+    .order-details h3 {
+        font-size: 19px;
+    }
+
+    .order-details p {
+        font-size: 13px;
+    }
+
+    .order-details .delivered {
+        font-size: 13px;
+    }
+
+    .footer-container {
+        width: 90%;
+        padding-bottom: 25px;
+    }
+
+    .footer-section h3 {
+        font-size: 18px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        font-size: 13px;
+    }
+
+}

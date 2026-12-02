@@ -1,0 +1,97 @@
+/* =========================
+   HEADER
+========================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:15px 40px;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* LOGO */
+
+header .logo{
+    font-family:Arial, sans-serif;
+    font-size:35px;
+    font-weight:bold;
+    color:darkred;
+    margin:0;
+    padding:0;
+    line-height:normal;
+}
+
+/* NAVIGATION */
+
+header nav{
+    display:flex;
+    align-items:center;
+}
+
+header nav a{
+    text-decoration:none;
+    color:#222;
+    margin:0 12px;
+    font-size:20px;
+    font-family:Arial, sans-serif;
+    font-weight:normal !important;
+    line-height:normal;
+}
+
+header nav a:hover{
+    color:darkred;
+    font-weight:normal !important;
+}
+
+/* SEARCH */
+
+header .search-box{
+    display:flex;
+    align-items:center;
+}
+
+header .search-box input{
+    padding:8px;
+    width:180px;
+    font-family:Arial, sans-serif;
+    font-size:14px;
+}
+
+header .search-box button{
+    padding:8px 15px;
+    background:darkred;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-family:Arial, sans-serif;
+    font-size:14px;
+}
+
+header .search-box button:hover{
+    background:#8b0000;
+}
+
+/* ICONS */
+
+header .icons{
+    display:flex;
+    align-items:center;
+}
+
+header .icons a{
+    text-decoration:none;
+    color:black;
+    margin-left:15px;
+    font-size:22px;
+    font-family:Arial, sans-serif;
+    font-weight:normal;
+}
+
+header .icons a:hover{
+    color:darkred;
+}

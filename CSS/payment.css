@@ -1,0 +1,232 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #fff5f7,
+        #fff0d9
+    );
+
+}
+
+
+/* PAYMENT PAGE */
+
+.payment-page{
+
+    width:100%;
+
+    padding:40px 20px;
+
+}
+
+
+/* HEADING */
+
+.payment-page > h1{
+
+    text-align:center;
+
+    color:#8b0000;
+
+    font-size:36px;
+
+    margin-bottom:30px;
+
+}
+
+
+/* PAYMENT BOX */
+
+.payment-box{
+
+    width:100%;
+
+    max-width:600px;
+
+    margin:0 auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+
+/* HEADINGS */
+
+.payment-box h2{
+
+    color:#a52a2a;
+
+    margin:20px 0;
+
+    border-bottom:2px solid #f2c14e;
+
+    padding-bottom:8px;
+
+}
+
+
+/* DETAILS */
+
+.payment-box p{
+
+    font-size:16px;
+
+    color:#444;
+
+    margin:12px 0;
+
+    line-height:1.5;
+
+}
+
+
+/* PAYMENT OPTIONS */
+
+.payment-option{
+
+    background:#fff8ed;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    margin:20px 0;
+
+}
+
+
+.payment-option label{
+
+    display:block;
+
+    margin:12px 0;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+
+.payment-option input{
+
+    margin-right:8px;
+
+}
+
+
+/* BUTTON */
+
+.payment-box button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:20px;
+
+    background:linear-gradient(
+        45deg,
+        #8b0000,
+        #d4af37
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.payment-box button:hover{
+
+    transform:scale(1.03);
+
+    box-shadow:
+        0 8px 20px rgba(139,0,0,.4);
+
+}
+
+
+/* FOOTER */
+
+.site-footer{
+
+    width:100%;
+
+    background:#000;
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:22px 10px;
+
+    margin-top:40px;
+
+}
+
+
+.site-footer p{
+
+    margin:0;
+
+    color:#fff;
+
+    font-size:15px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    .payment-page{
+
+        padding:25px 15px;
+
+    }
+
+
+    .payment-page > h1{
+
+        font-size:28px;
+
+    }
+
+
+    .payment-box{
+
+        padding:25px 20px;
+
+    }
+
+}

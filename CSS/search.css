@@ -1,0 +1,228 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+
+body{
+    background:#f8f8f8;
+}
+
+
+/* Header */
+
+header{
+
+    background:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+
+}
+
+
+header h1{
+
+    color:darkred;
+    font-size:32px;
+
+}
+
+
+nav a{
+
+    text-decoration:none;
+    color:#222;
+    margin:0 12px;
+    font-size:18px;
+    font-weight:bold;
+
+}
+
+
+nav a:hover{
+
+    color:darkred;
+
+}
+
+
+
+/* Search Section */
+
+.search-container{
+
+    text-align:center;
+    padding:50px 20px;
+
+}
+
+
+.search-container h2{
+
+    color:darkred;
+    font-size:35px;
+    margin-bottom:25px;
+
+}
+
+
+
+.search-box input{
+
+    width:350px;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #aaa;
+    border-radius:5px;
+
+}
+
+
+
+.search-box button{
+
+    padding:12px 25px;
+    background:darkred;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+.search-box button:hover{
+
+    background:#8b0000;
+
+}
+
+
+
+/* Products */
+
+.products{
+
+    padding:40px;
+
+}
+
+
+.product-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+
+}
+
+
+
+.card{
+
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+    transition:.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.card img{
+
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:10px;
+
+}
+
+
+.card h3{
+
+    margin:15px 0;
+    color:#222;
+
+}
+
+
+.card p{
+
+    font-size:22px;
+    color:darkred;
+    font-weight:bold;
+
+}
+
+
+.cart-btn{
+
+    margin-top:15px;
+    padding:10px 20px;
+    background:darkred;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+
+}
+
+
+.cart-btn:hover{
+
+    background:#8b0000;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    header{
+
+        flex-direction:column;
+        gap:15px;
+
+    }
+
+
+    nav a{
+
+        display:inline-block;
+        margin:8px;
+
+    }
+
+
+    .search-box input{
+
+        width:80%;
+
+    }
+
+
+    .products{
+
+        padding:20px;
+
+    }
+
+}

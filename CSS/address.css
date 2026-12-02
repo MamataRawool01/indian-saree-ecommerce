@@ -1,0 +1,212 @@
+/* ========================================
+   ADDRESS PAGE
+======================================== */
+
+.address-page
+{
+    min-height: 70vh;
+    padding: 40px 15px;
+    background: #f8f5f2;
+}
+
+
+.address-container
+{
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+.address-container h1
+{
+    text-align: center;
+    color: #8b0000;
+    margin: 0 0 25px;
+    font-size: 28px;
+}
+
+
+/* ========================================
+   ERROR
+======================================== */
+
+.error-message
+{
+    background: #ffe5e5;
+    color: #b00000;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   LABEL
+======================================== */
+
+.address-container form > label
+{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333333;
+}
+
+
+/* ========================================
+   INPUT
+======================================== */
+
+.address-container input[type="text"],
+.address-container input[type="tel"],
+.address-container textarea
+{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #ffffff;
+    color: #333333;
+}
+
+
+.address-container textarea
+{
+    min-height: 85px;
+    resize: vertical;
+}
+
+
+/* ========================================
+   FOCUS
+======================================== */
+
+.address-container input:focus,
+.address-container textarea:focus
+{
+    outline: none;
+    border-color: #8b0000;
+    box-shadow: 0 0 0 2px rgba(139, 0, 0, 0.08);
+}
+
+
+/* ========================================
+   BUTTON AREA
+======================================== */
+
+.address-buttons
+{
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   SAVE / UPDATE
+======================================== */
+
+.save-address-btn
+{
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #8b0000;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.save-address-btn:hover
+{
+    background: #650000;
+}
+
+
+/* ========================================
+   CANCEL
+======================================== */
+
+.cancel-btn
+{
+    flex: 1;
+    padding: 12px 20px;
+    border-radius: 6px;
+    background: #777777;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.cancel-btn:hover
+{
+    background: #555555;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.site-footer
+{
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px)
+{
+
+    .address-page
+    {
+        padding: 25px 12px;
+    }
+
+
+    .address-container
+    {
+        padding: 20px;
+    }
+
+
+    .address-container h1
+    {
+        font-size: 24px;
+    }
+
+
+    .address-buttons
+    {
+        flex-direction: column;
+    }
+
+
+    .save-address-btn,
+    .cancel-btn
+    {
+        width: 100%;
+    }
+
+}

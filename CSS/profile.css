@@ -1,0 +1,777 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    font-family: Arial, sans-serif;
+
+    background: #f5f5f5;
+
+    color: #222;
+}
+
+
+/* =========================================
+   PROFILE PAGE
+========================================= */
+
+.profile-page {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 40px 20px 60px;
+
+    flex: 1;
+}
+
+
+/* =========================================
+   PROFILE HEADER
+========================================= */
+
+.profile-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+
+    padding: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #bd0057,
+        #f0a43c
+    );
+
+    border-radius: 20px;
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   AVATAR
+========================================= */
+
+.profile-avatar {
+
+    width: 75px;
+
+    height: 75px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: white;
+
+    color: #bd0057;
+
+    font-size: 32px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.profile-heading h1 {
+
+    margin: 0 0 7px;
+
+    font-size: 30px;
+}
+
+.profile-heading p {
+
+    margin: 0;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.profile-message {
+
+    margin-bottom: 20px;
+
+    padding: 14px 18px;
+
+    border-radius: 10px;
+
+    background: #dc3545;
+
+    color: white;
+
+    font-weight: bold;
+}
+
+.profile-message.success {
+
+    background: #198754;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.profile-card {
+
+    margin-bottom: 25px;
+
+    padding: 28px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+.profile-card h2 {
+
+    margin: 0;
+
+    color: #333;
+
+    font-size: 23px;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.form-group {
+
+    margin-top: 20px;
+}
+
+.form-group label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #444;
+
+    font-weight: bold;
+}
+
+.form-group input {
+
+    width: 100%;
+
+    height: 48px;
+
+    padding: 0 14px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+.form-group input:focus {
+
+    border-color: #bd0057;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(189, 0, 87, 0.10);
+}
+
+
+/* =========================================
+   UPDATE
+========================================= */
+
+.update-btn {
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #bd0057;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.update-btn:hover {
+
+    background: #920043;
+}
+
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.section-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+.section-link {
+
+    padding: 8px 14px;
+
+    border-radius: 7px;
+
+    background: #bd0057;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.section-link:hover {
+
+    background: #920043;
+}
+
+
+/* =========================================
+   WISHLIST GRID
+========================================= */
+
+.wishlist-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+
+/* =========================================
+   WISHLIST ITEM
+========================================= */
+
+.wishlist-item {
+
+    display: flex;
+
+    gap: 15px;
+
+    padding: 15px;
+
+    border: 1px solid #eee;
+
+    border-radius: 12px;
+
+    background: #fff;
+
+    transition: 0.2s;
+}
+
+.wishlist-item:hover {
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.10);
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.wishlist-image {
+
+    width: 110px;
+
+    height: 130px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    background: #eee;
+}
+
+.wishlist-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* =========================================
+   WISHLIST INFO
+========================================= */
+
+.wishlist-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    justify-content: center;
+}
+
+.wishlist-info h3 {
+
+    margin: 0 0 10px;
+
+    font-size: 17px;
+}
+
+.price {
+
+    margin: 0 0 15px;
+
+    color: #bd0057;
+
+    font-size: 18px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   VIEW BUTTON
+========================================= */
+
+.view-btn {
+
+    display: inline-block;
+
+    padding: 8px 13px;
+
+    border-radius: 7px;
+
+    background: #bd0057;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.view-btn:hover {
+
+    background: #920043;
+}
+
+
+/* =========================================
+   EMPTY
+========================================= */
+
+.empty-box {
+
+    padding: 35px 20px;
+
+    border: 2px dashed #ddd;
+
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.empty-icon {
+
+    margin-bottom: 10px;
+
+    font-size: 40px;
+}
+
+.empty-box h3 {
+
+    margin: 5px 0 8px;
+
+    font-size: 20px;
+}
+
+.empty-box p {
+
+    margin: 0 0 20px;
+
+    color: #777;
+}
+
+
+/* =========================================
+   SHOP BUTTON
+========================================= */
+
+.shop-btn {
+
+    display: inline-block;
+
+    padding: 11px 20px;
+
+    border-radius: 8px;
+
+    background: #bd0057;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.shop-btn:hover {
+
+    background: #920043;
+}
+
+
+/* =========================================
+   ORDERS
+========================================= */
+
+.orders-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.order-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 18px;
+
+    border: 1px solid #eee;
+
+    border-radius: 10px;
+
+    background: #fafafa;
+}
+
+.order-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.order-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #fff0f6;
+
+    font-size: 24px;
+}
+
+.order-info span {
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+.order-info strong {
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   ORDER BUTTON
+========================================= */
+
+.order-btn {
+
+    display: inline-block;
+
+    padding: 10px 17px;
+
+    border-radius: 7px;
+
+    background: #bd0057;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.order-btn:hover {
+
+    background: #920043;
+}
+
+
+/* =========================================
+   LOGOUT
+========================================= */
+
+.logout-area {
+
+    margin-top: 5px;
+
+    margin-bottom: 10px;
+
+    text-align: center;
+}
+
+.logout-btn {
+
+    display: inline-block;
+
+    padding: 12px 35px;
+
+    border-radius: 9px;
+
+    background: #000;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+
+    background: #bd0057;
+}
+
+
+/* =========================================
+   BLACK FOOTER
+========================================= */
+
+.site-footer {
+
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 18px 10px;
+
+    background: #000;
+
+    color: #fff;
+
+    text-align: center;
+
+    font-size: 15px;
+}
+
+.site-footer p {
+
+    margin: 0;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 800px) {
+
+    .wishlist-grid {
+
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .profile-page {
+
+        padding: 25px 15px 40px;
+    }
+
+    .profile-header {
+
+        padding: 20px;
+
+        gap: 12px;
+    }
+
+    .profile-avatar {
+
+        width: 60px;
+
+        height: 60px;
+
+        font-size: 25px;
+    }
+
+    .profile-heading h1 {
+
+        font-size: 24px;
+    }
+
+    .profile-heading p {
+
+        font-size: 14px;
+    }
+
+    .profile-card {
+
+        padding: 20px 15px;
+    }
+
+    .wishlist-item {
+
+        flex-direction: row;
+    }
+
+    .order-item {
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .order-btn {
+
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .profile-header {
+
+        align-items: flex-start;
+    }
+
+    .profile-avatar {
+
+        width: 50px;
+
+        height: 50px;
+
+        font-size: 21px;
+    }
+
+    .profile-heading h1 {
+
+        font-size: 21px;
+    }
+
+    .wishlist-item {
+
+        flex-direction: column;
+    }
+
+    .wishlist-image {
+
+        width: 100%;
+
+        height: 220px;
+    }
+
+}

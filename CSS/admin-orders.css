@@ -1,0 +1,402 @@
+/* =========================================
+   ADMIN ORDERS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.admin-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto 60px;
+}
+
+.admin-container h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #000;
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   ORDER CARD
+========================================= */
+
+.admin-order-card {
+    width: 100%;
+    background: #fff;
+
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 22px;
+    margin-bottom: 25px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+
+    transition: 0.3s;
+}
+
+.admin-order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.15);
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.order-image img {
+    width: 150px;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+
+/* =========================================
+   ORDER DETAILS
+========================================= */
+
+.order-info {
+    flex: 1;
+}
+
+.order-info h3 {
+    font-size: 23px;
+    color: #111;
+
+    margin-bottom: 15px;
+}
+
+.order-info p {
+    margin: 8px 0;
+
+    font-size: 15px;
+    color: #555;
+}
+
+.order-info p b {
+    color: #111;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status {
+    display: inline-block;
+
+    background: #000;
+    color: #fff;
+
+    padding: 6px 12px;
+
+    margin-left: 5px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   STATUS FORM
+========================================= */
+
+.status-form {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 18px;
+}
+
+.status-form select {
+    padding: 10px 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    background: #fff;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.status-form button {
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #000;
+    color: #fff;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.status-form button:hover {
+    background: #333;
+    color: #ffd166;
+}
+
+
+/* =========================================
+   NO ORDERS
+========================================= */
+
+.no-orders {
+    background: #fff;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    width: 100%;
+
+    background: #000;
+
+    color: #fff;
+
+    margin-top: 50px;
+
+    padding-top: 45px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 50px;
+
+    padding-bottom: 40px;
+}
+
+.footer-section {
+    flex: 1;
+}
+
+.footer-section h3 {
+    color: #ffd166;
+
+    font-size: 21px;
+
+    margin-bottom: 18px;
+}
+
+.footer-section p {
+    color: #ddd;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin: 7px 0;
+}
+
+.footer-section a {
+    display: block;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    margin: 10px 0;
+
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #ffd166;
+
+    padding-left: 6px;
+}
+
+
+/* =========================================
+   FOOTER BOTTOM
+========================================= */
+
+.footer-bottom {
+    width: 100%;
+
+    border-top: 1px solid #333;
+
+    text-align: center;
+
+    padding: 18px 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: #aaa;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    .admin-container {
+        width: 92%;
+        margin-top: 25px;
+    }
+
+    .admin-container h2 {
+        font-size: 27px;
+    }
+
+    .admin-order-card {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 20px;
+    }
+
+    .order-image img {
+        width: 150px;
+        height: 180px;
+    }
+
+    .order-info {
+        width: 100%;
+    }
+
+    .status-form {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    .status-form select {
+        width: 100%;
+    }
+
+    .status-form button {
+        width: 100%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 30px;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .footer-section a:hover {
+        padding-left: 0;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .admin-container {
+        width: 94%;
+    }
+
+    .admin-container h2 {
+        font-size: 24px;
+    }
+
+    .admin-order-card {
+        padding: 15px;
+    }
+
+    .order-image img {
+        width: 140px;
+        height: 170px;
+    }
+
+    .order-info h3 {
+        font-size: 19px;
+    }
+
+    .order-info p {
+        font-size: 13px;
+    }
+
+    .footer-container {
+        width: 92%;
+    }
+
+    .footer-section h3 {
+        font-size: 18px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        font-size: 13px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}

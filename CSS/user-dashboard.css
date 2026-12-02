@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: url("../images/saree1.jpeg") no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,0.95);
+    padding:15px 40px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    color:darkred;
+    font-size:32px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    margin-left:20px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:darkred;
+}
+
+/* Dashboard */
+
+.dashboard{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+    background:rgba(0,0,0,0.45);
+}
+
+.dashboard h2{
+    color:#fff;
+    font-size:40px;
+    margin-bottom:40px;
+    text-shadow:2px 2px 5px rgba(0,0,0,.5);
+}
+
+/* Cards */
+
+.options{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    width:100%;
+    max-width:900px;
+}
+
+.option-card{
+    text-decoration:none;
+    background:rgba(255,255,255,0.92);
+    color:#222;
+    padding:50px 20px;
+    border-radius:12px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.option-card:hover{
+    background:darkred;
+    color:#fff;
+    transform:translateY(-10px) scale(1.03);
+}
+
+/* Footer */
+
+footer{
+    background:rgba(34,34,34,0.95);
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    font-size:16px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:8px;
+    }
+
+    .dashboard h2{
+        font-size:30px;
+    }
+
+    .option-card{
+        font-size:20px;
+        padding:40px 15px;
+    }
+}
